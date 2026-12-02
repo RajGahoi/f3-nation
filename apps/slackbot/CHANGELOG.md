@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## [2.15.1](https://github.com/F3-Nation/f3-nation/compare/slackbot@2.15.0...slackbot@2.15.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **slackbot:** alphabetize preblast and backblast dropdowns ([#1917](https://github.com/F3-Nation/f3-nation/issues/1917)) ([77ccac9](https://github.com/F3-Nation/f3-nation/commit/77ccac97050e9bc600277efa61981da52df94e64))
+* **slackbot:** record the replacement preblast Home posts when an update fails ([#1927](https://github.com/F3-Nation/f3-nation/issues/1927)) ([961e980](https://github.com/F3-Nation/f3-nation/commit/961e980bdc1f5ad540829d1c69a776547f7a9cc6))
+* **slackbot:** snapshot SLACK_USERS before iterating in Positions lookup ([#1926](https://github.com/F3-Nation/f3-nation/issues/1926)) ([7568467](https://github.com/F3-Nation/f3-nation/commit/75684678ce8baedaaa9fedb5a8a91355635afbfd))
+
 ## [2.15.0](https://github.com/F3-Nation/f3-nation/compare/slackbot@2.14.0...slackbot@2.15.0) (2026-12-01)
 
 

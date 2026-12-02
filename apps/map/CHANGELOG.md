@@ -1,5 +1,22 @@
 # Changelog
 
+## [7.12.2](https://github.com/F3-Nation/f3-nation/compare/map@7.12.1...map@7.12.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **map:** stop search results borrowing another AO's logo ([#1850](https://github.com/F3-Nation/f3-nation/issues/1850)) ([47e8dfd](https://github.com/F3-Nation/f3-nation/commit/47e8dfdc7665c30f964afa9b8e524b455b07e14e))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 0.20.0
+    * @acme/auth bumped to 0.3.3
+    * @acme/logger bumped to 0.4.0
+    * @acme/validators bumped to 0.6.2
+
 ## [7.12.1](https://github.com/F3-Nation/f3-nation/compare/map@7.12.0...map@7.12.1) (2026-12-01)
 
 

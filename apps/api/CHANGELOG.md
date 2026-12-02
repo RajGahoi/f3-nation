@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.15.2](https://github.com/F3-Nation/f3-nation/compare/api@6.15.1...api@6.15.2) (2026-12-02)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 0.20.0
+    * @acme/db bumped to 0.13.1
+    * @acme/logger bumped to 0.4.0
+
 ## [6.15.1](https://github.com/F3-Nation/f3-nation/compare/api@6.15.0...api@6.15.1) (2026-12-01)
 
 
